@@ -4,7 +4,7 @@ import "./App.css";
 function App() {
   const [city, setCity] = useState("");
   const [weather, setWeather] = useState(null);
-  const API_KEY = "0b9cc302e906a46074ef0251e8f02e10"; // ✅ Your API key
+  const API_KEY = process.env.REACT_APP_WEATHER_API_KEY;; // ✅ Your API key
 
   const handleSearch = async () => {
     if (!city) return alert("Please enter a city name!");
